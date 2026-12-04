@@ -1,1 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sydney Ellis">
+    <meta name="description" content="Dungeon Loot Splitter">
+    <title>Dungeon Loot Splitter</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Dungeon Loot Splitter</h1>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>Party Setup</h2>
+            <label for="partySize">Number of Party Members:</label>
+            <input type="number" id="partySize" min="1" step="1">
+        </section>
+
+        <section class="panel">
+            <h2>Add Loot</h2>
+            <label for="lootName">Loot Name:</label>
+            <input type="text" id="lootName">
+
+            <label for="lootValue">Loot Value:</label>
+            <input type="number" id="lootValue" min="0" step="0.01">
+
+            <button id="addLootButton">Add Loot</button>
+            <p id="addMessage" aria-live="polite"></p>
+        </section>
+
+        <section class="panel">
+            <h2>Loot List</h2>
+            <ul id="lootList"></ul>
+            <p>Total Loot: $<span id="totalLoot">0.00</span></p>
+        </section>
+
+        <section class="panel">
+            <h2>Split Loot</h2>
+            <button id="splitLootButton">Split Loot</button>
+            <p>Total Loot: $<span id="splitTotal">0.00</span></p>
+            <p>Loot Per Party Member: <span id="lootPerMember">$0.00</span></p>
+            <p id="splitMessage" aria-live="polite"></p>
+        </section>
+
+        <section class="panel reflection">
+            <h2>Logic Explanation</h2>
+            <p>I used an array to store each loot item and its value as
+            an object. The loops go through the array to display the
+            loot and calculate the total. The if statements check
+            for invalid entries before allowing the user to add
+            or split the loot. The total is divided by the number
+            of party members so everyone gets an equal amount.</p>
+        </section>
+    </main>
+</body>
+</html>
 
