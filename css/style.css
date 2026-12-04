@@ -1,1 +1,62 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
 
+body {
+    background-color: navy;
+    color: white;
+    margin: 20px;
+}
+
+header {
+    text-align: center;
+}
+
+main {
+    background-color: white;
+    padding: 20px;
+}
+
+.panel {
+    background-color: white;
+    color: navy;
+    border: 2px solid navy;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input {
+    background-color: white;
+    color: navy;
+    padding: 8px;
+    margin-top: 5px;
+    border: 2px solid navy;
+    width: 100%;
+}
+
+button {
+    display: block;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: darkred;
+    color: white;
+    border: 2px solid navy;
+}
+
+@media (min-width: 768px) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .reflection {
+        grid-column: span 2;
+    }
+}
